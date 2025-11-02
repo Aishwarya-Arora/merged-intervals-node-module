@@ -1,0 +1,13 @@
+{
+  "name": "challenge",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type":"commonjs",
+  "scripts": {
+    "start": "node mergedIntervals.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
